@@ -1,0 +1,315 @@
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #e8f4ed;
+  background: #07110d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top, #123c27, transparent 50%),
+    #07110d;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 6%;
+  background: #091710;
+  border-bottom: 1px solid #245237;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand b {
+  color: #39eb83;
+  letter-spacing: 3px;
+  font-size: 18px;
+}
+
+.brand small {
+  display: block;
+  font-size: 10px;
+  color: #8bad96;
+  letter-spacing: 2px;
+  margin-top: 4px;
+}
+
+.logo {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #39eb83;
+  border-radius: 10px;
+  color: #39eb83;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.online {
+  color: #39eb83;
+  font-size: 11px;
+}
+
+.offline {
+  color: #ffad55;
+  font-size: 11px;
+}
+
+main {
+  max-width: 1150px;
+  margin: auto;
+  padding: 25px 18px;
+}
+
+.hero {
+  padding: 35px 10px;
+}
+
+.eyebrow, label {
+  color: #82b895;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+h1 {
+  font-size: clamp(35px, 7vw, 55px);
+  line-height: 1.1;
+}
+
+h1 em {
+  color: #39eb83;
+  font-style: normal;
+}
+
+h2 {
+  font-size: 19px;
+  margin-top: 8px;
+}
+
+p, small {
+  color: #8ba997;
+}
+
+.primary, .outline {
+  padding: 13px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.primary {
+  background: #39eb83;
+  color: #06130b;
+  border: none;
+}
+
+.outline {
+  background: #102419;
+  color: #39eb83;
+  border: 1px solid #287a49;
+  margin-top: 15px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.stats article, .panel {
+  background: linear-gradient(145deg, #10251a, #0a1710);
+  border: 1px solid #234b33;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 14px;
+}
+
+.stats strong {
+  display: block;
+  font-size: 17px;
+  color: #39eb83;
+  margin: 12px 0;
+}
+
+.marketlist {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+  margin-top: 17px;
+}
+
+.market {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  padding: 13px 9px;
+  background: #09170f;
+  border: 1px solid #234b33;
+  border-radius: 8px;
+  color: #e8f4ed;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.market.active {
+  border-color: #39eb83;
+  background: #123522;
+}
+
+.market b {
+  color: #39eb83;
+  font-size: 10px;
+}
+
+.digits {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 5px;
+  height: 145px;
+  margin-top: 20px;
+}
+
+.digit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: end;
+  gap: 7px;
+}
+
+.digit b {
+  color: white;
+}
+
+.digit small {
+  font-size: 9px;
+}
+
+.bar {
+  width: 100%;
+  height: 90px;
+  background: #173020;
+  display: flex;
+  align-items: end;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar i {
+  width: 100%;
+  display: block;
+  background: linear-gradient(#4cf394, #13773c);
+  border-radius: 4px;
+}
+
+.rates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.rates div {
+  background: #09170f;
+  border: 1px solid #234b33;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.rates strong {
+  display: block;
+  color: #39eb83;
+  font-size: 24px;
+  margin-top: 10px;
+}
+
+.notice {
+  padding: 12px;
+  background: #10271a;
+  border-left: 3px solid #39eb83;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.settings {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.settings label {
+  display: block;
+  margin-bottom: 7px;
+}
+
+.settings select {
+  width: 100%;
+  background: #09170f;
+  color: white;
+  border: 1px solid #286342;
+  border-radius: 7px;
+  padding: 11px;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+  font-size: 11px;
+  letter-spacing: 0;
+}
+
+input {
+  accent-color: #39eb83;
+}
+
+footer {
+  text-align: center;
+  color: #73947f;
+  font-size: 10px;
+  padding: 25px;
+}
+
+@media(max-width:600px) {
+  main {
+    padding: 18px 12px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stats article {
+    padding: 12px;
+  }
+
+  .marketlist {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .digits {
+    gap: 3px;
+  }
+
+  .digit small {
+    font-size: 8px;
+  }
+  }
